@@ -52,6 +52,18 @@
       "created_at": "2026-12-23T05:19:15.635Z",
       "sender": "macOS",
       "is_cancelled": false
+    },
+    {
+      "id": "6c8ab739-7741-4279-acfc-446dcb72f86e",
+      "role": "user",
+      "content": "طيب ممكن تبدا في الإصلاحات دي كلها وتتأكد وتعمل بيئة اختيار حقيقة جدا جدا بالظبط كاننا عند عميل بعد ما تعمل كل الاختبارات وتعملها qa testing قوي واعمل ميرج علي الماستر من ال pr اللي تعمله معاك صلاحيه",
+      "status": "pending",
+      "model": "gemini-helium-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-23T05:23:06.773Z",
+      "sender": "ios",
+      "is_cancelled": false
     }
   ]
 }

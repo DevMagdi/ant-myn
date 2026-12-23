@@ -3,6 +3,31 @@
   "name": "انت مين ؟",
   "createdAt": "2026-12-23T05:13:30.786Z",
   "filename": "264d727c-639a-4569-a796-3c76dcdbe8d9.json",
-  "geminiStarted": false,
-  "messages": []
+  "geminiStarted": true,
+  "messages": [
+    {
+      "id": "ae21ecf8-eabb-4286-a25d-6e6316e0b8e7",
+      "role": "user",
+      "content": "انت مين ؟",
+      "status": "pending",
+      "model": "gemini-helium-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-23T05:14:23.778Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "b823dd62-10ce-430d-b302-d1035353f33d",
+      "role": "agent",
+      "content": "أنا **Antigravity**، مساعد ذكاء اصطناعي من تصميم فريق Google DeepMind، وأعمل بنموذج **Gemini Helium** من Google.\n\nأقدر أساعدك في كتابة الكود، تعديل المشروع، حل المشاكل، تصميم المواقع، وتنفيذ الأوامر خطوة بخطوة. حابب نبدأ بإيه النهارده؟",
+      "status": "completed",
+      "model": "gemini-helium-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "ae21ecf8-eabb-4286-a25d-6e6316e0b8e7",
+      "created_at": "2026-12-23T05:14:29.176Z",
+      "sender": "macOS",
+      "is_cancelled": false
+    }
+  ]
 }
